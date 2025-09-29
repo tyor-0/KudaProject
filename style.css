@@ -397,6 +397,52 @@ nav {
     justify-content: center;
 }
 
+@media (max-width: 480px) {
+  .open-account {
+    flex-direction: column; /* stack items */
+    text-align: center;     /* center text */
+    width: 100%;
+    margin: 20px auto;
+    gap: 20px;
+  }
+
+  .openaccount-text {
+    width: 90%;   /* make text block wide */
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .openaccount-text h2 {
+    font-size: 1.4em;   /* smaller heading for mobile */
+    line-height: 1.4;
+  }
+
+  .openaccount-text p {
+    font-size: 0.9em;
+    line-height: 1.5;
+  }
+
+  .openaccount-text a {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #40196D;
+    text-decoration: none;
+  }
+
+  .openaccount-text a:hover {
+    text-decoration: underline;
+  }
+
+  .openaccount-image img {
+    width: 90%;  /* shrink image for mobile */
+    max-width: 300px;
+    height: auto;
+  }
+}
+
+
 @media(max-width: 1356px) {
     .open-account {
         width: 90%;
@@ -510,6 +556,68 @@ nav {
 .pitch-text a {
     text-decoration: underline;
 }
+
+@media (max-width: 480px) {
+  /* === General Section Layout === */
+  .open-account,
+  .pitch-section {
+    flex-direction: column;   /* stack items */
+    text-align: center;
+    width: 100%;
+    margin: 20px auto;
+    gap: 20px;
+  }
+
+  /* === Text Styling === */
+  .openaccount-text,
+  .pitch-text {
+    width: 90%;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .openaccount-text h2,
+  .pitch-text h2 {
+    font-size: 1.4em;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    color: #40196D;
+    font-weight: 900;
+  }
+
+  .openaccount-text p,
+  .pitch-text p {
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+
+  .openaccount-text a,
+  .pitch-text a {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #40196D;
+    text-decoration: none;
+  }
+
+  .openaccount-text a:hover,
+  .pitch-text a:hover {
+    text-decoration: underline;
+  }
+
+  /* === Images === */
+  .openaccount-image img,
+  .pitch-section img {
+    width: 90%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
 
 @media(max-width: 1377px) {
     .pitch-section {
@@ -836,6 +944,63 @@ td {
 }
 
 
+@media (max-width: 480px) {
+  .more-section {
+    width: 90%;
+    margin: 50px auto;
+  }
+
+  .more-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+    margin: 30px auto;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .card h2 {
+    font-size: 1.3em;
+  }
+
+  .card p {
+    font-size: 0.95em;
+    margin-bottom: 15px;
+  }
+
+  .card a {
+    font-size: 0.9em;
+  }
+
+  .icon {
+    margin: 0 auto 15px auto;
+    width: 45px;
+    height: 45px;
+    padding: 8px;
+  }
+
+  .icon i {
+    font-size: 18px;
+  }
+
+  .more-text h2 {
+    font-size: 1.8em;
+  }
+}
+
+
+
+
+
+
+
+
+
 /* GET THE APP */
 .money-app {
     display: flex;
@@ -885,6 +1050,81 @@ td {
 .app i{
     font-size: 30px;
 }
+
+@media (max-width: 480px) {
+  .money-app {
+    flex-direction: column;
+    width: 90%;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .money-text {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .money-text h1 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+  }
+
+  .app-text p {
+    font-size: 0.95em;
+    margin-bottom: 10px;
+  }
+
+  .app-button {
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    margin-top: 15px;
+  }
+
+  .app {
+    width: 80%;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .app i,
+  .app img {
+    font-size: 24px;
+    width: 24px;
+  }
+
+  .app h4 {
+    font-size: 1em;
+  }
+
+  .money-image {
+    display: none; /* Ensure it's visible */
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .money-image img {
+    width: 80%;
+    max-width: 300px;
+    height: auto;
+    display: inline-block; /* Prevent accidental hiding */
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1004,3 +1244,64 @@ footer {
 .site-footer p {
   margin-bottom: 20px;    
 }
+
+@media (max-width: 480px) {
+    .contact {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+  .contact-section {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+  }
+
+  .contact-section h2,
+  .contact-section p {
+    font-size: 1em;
+    margin-bottom: 10px;
+  }
+
+  .download-buttons {
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+    margin: 20px 0;
+  }
+
+  .download-buttons button {
+    width: 80%;
+    padding: 10px;
+    font-size: 0.9em;
+  }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    margin: 20px 0;
+    flex-wrap: wrap;
+  }
+
+  .social-icons i {
+    font-size: 20px;
+  }
+
+  .office-locations {
+    margin-top: 20px;
+    font-size: 0.9em;
+  }
+
+  .office-locations div {
+    margin-bottom: 15px;
+  }
+
+  .sign-in-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+}
+
