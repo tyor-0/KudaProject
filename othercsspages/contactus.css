@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* HEADER */
+
+header {
+    color: #40196D;
+    text-align: center;
+    align-items: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 5;
+    position: fixed;
+    /* 🔥 keeps it stuck at the top */
+    top: 0;
+    /* position at the top of the page */
+    left: 0;
+    /* align to the left */
+    width: 100%;
+    /* span across the page */
+    background: white;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 80px;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.rightside {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+
+.header-button {
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 136px;
+    background-color: #40196D;
+}
+
+.leftside {
+    display: flex;
+    align-items: center;
+    gap: 4em;
+}
+
+.list {
+    display: flex;
+    gap: 2em;
+}
+
+.fa-bars {
+    visibility: hidden;
+}
+
+
+/* HEADER MEDIA QUERY */
+@media(max-width: 1120px) {
+    nav {
+        width: 100%;
+    }
+
+    .leftside {
+        gap: 2em;
+    }
+}
+
+@media(max-width: 991px) {
+    nav {
+        width: 96%;
+    }
+
+    .list {
+        display: none;
+    }
+
+    .signIn,
+    .header-button {
+        display: none;
+    }
+
+    .fa-bars {
+        visibility: visible;
+    }
+}
+
+
+/* OPEN-ACCOUNT SECTION */
+
+.open-account {
+    /* width: 80%;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12em; */
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: 100px auto;
+}
+
+.openaccount-text {
+    width: 30%;
+    padding-left: 20px;
+    margin: 50px;
+    /* border: 2px solid red; */
+}
+
+.openaccount-text h2 {
+    color: #40196D;
+    margin-bottom: 20px;
+    font-weight: 900;
+    font-size: 2.3em;
+}
+
+.openaccount-text p {
+    margin-bottom: 20px;
+}
+
+.openaccount-text a {
+    text-decoration: underline;
+}
+
+.openaccount-image {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+}
+
+.help-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media(max-width: 1356px) {
+    .open-account {
+        width: 90%;
+    }
+
+    .openaccount-text h2 {
+        font-size: 2.2em;
+    }
+}
+
+@media(max-width: 1342px) {
+
+    .openaccount-text h2 {
+        font-size: 2em;
+    }
+}
+
+@media(max-width: 1313px) {
+
+    .openaccount-text h2 {
+        font-size: 1.8em;
+    }
+}
+
+@media(max-width: 1282px) {
+    /* .openaccount-text {
+        width: 50%;
+    } */
+
+    .openaccount-text h2 {
+        font-size: 1.5em;
+    }
+}
+
+@media(max-width: 1200px) {
+    .open-account {
+        width: 100%;
+    }
+}
+
+@media(max-width: 991px) {
+    .open-account {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .openaccount-text {
+        width: 30%;
+    }
+
+    .openaccount-text h2 {
+        font-size: 2em;
+    }
+}
+
+@media(max-width: 859px) {
+
+    .openaccount-text {
+        width: 35%;
+    }
+}
+
+@media(max-width: 700px) {
+    .openaccount-text {
+        width: 40%;
+    }
+
+    /* .openaccount-text h2{
+        font-size: 1.8em;
+    } */
+}
+
+
+.money-app {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 70%;
+    margin: 50px auto;
+    /* border: 2px solid red; */
+    background-color: #EFF1FF;
+    border-radius: 5px;
+}
+
+.money-text {
+    width: 50%;
+    /* border: 2px solid red; */
+    padding: 20px;
+}
+
+.money-text h1 {
+    color: #40196D;
+    font-weight: 800;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.app-text {
+    /* font-size: 1.2em; */
+    margin-bottom: 23px;
+}
+
+.app-button {
+    display: flex;
+    gap: 1em;
+    /* border: 2px solid red; */
+}
+
+.app {
+    display: flex;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    align-items: center;
+    gap: 1em;
+}
+
+.app i{
+    font-size: 30px;
+}
+
+
+
+
+
+/* FIRST-FOOTER */
+footer {
+    width: 80%;
+    margin: auto;
+}
+
+.first-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px 20px;
+    gap: 2em;
+    flex-wrap: wrap;
+    /* width: 80%; */
+    margin: 100px auto;
+    margin-bottom: 0;
+    line-height: 1.8em;
+    /* border: 2px solid #E0D4F5; */
+    text-decoration: none;
+}
+
+
+.first-footer h4 {
+    color: #40196D;
+    text-decoration: none;
+}
+
+.first-footer li {
+    font-size: 14px;
+}
+
+.second-footer{
+    width: 90%;
+    margin: auto;
+}
+
+.footer-app-button .app h4 {
+    color: white;
+    text-decoration: none;
+}
+
+.web {
+    background-color: #40196D;
+}
+
+.footer-app-button {
+    /* margin-top: 50px; */
+    display: flex;
+    gap: 1em;
+    /* border: 2px solid red; */
+    margin-bottom: 50px;
+}
+
+.socials {
+    /* border: 2px solid red; */
+    text-align: center;
+    color: #6a0dad;
+    font-size: 14px;
+    font-family: sans-serif;
+
+}
+
+.contact{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+
+.contact h4{
+    color: #40196D;
+    margin-bottom: 20px;
+}
+
+.social-media{
+    display: flex;
+    gap: 1em;
+    margin-top: 10px;
+}
+
+.social-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #F3F5FF; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #6a0dad;
+}
+
+.site-footer {
+  background: #fff;      
+  color: #555;           
+  font-size: 12px;         
+  line-height: 1.6;       
+  /* max-width: 1200px; */
+  margin: 0 auto;          
+  padding: 40px 0px;   
+}
+
+.site-footer p {
+  margin-bottom: 20px;    
+}

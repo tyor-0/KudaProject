@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* HEADER */
+
+header {
+    color: #40196D;
+    text-align: center;
+    align-items: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 5;
+    position: fixed;
+    /* 🔥 keeps it stuck at the top */
+    top: 0;
+    /* position at the top of the page */
+    left: 0;
+    /* align to the left */
+    width: 100%;
+    /* span across the page */
+    background: white;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 80px;
+}
+
+nav {
+    width: 65%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+    align-items: center;
+}
+
+.rightside {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language {
+    display: flex;
+    gap: 5px;
+}
+
+
+.fa-globe {
+    font-size: 15px;
+}
+
+.fa-chevron-down {
+    font-size: 15px;
+}
+
+
+.header-button {
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 136px;
+    background-color: #40196D;
+}
+
+.leftside {
+    display: flex;
+    align-items: center;
+    gap: 4em;
+}
+
+.list {
+    display: flex;
+    gap: 2em;
+}
+
+.fa-bars {
+    visibility: hidden;
+}
+
+
+/* HEADER MEDIA QUERY */
+@media(max-width: 1120px) {
+    nav {
+        width: 100%;
+    }
+
+    .leftside {
+        gap: 2em;
+    }
+}
+
+@media(max-width: 991px) {
+    nav {
+        width: 96%;
+    }
+
+    .list {
+        display: none;
+    }
+
+    .signIn,
+    .header-button {
+        display: none;
+    }
+
+    .fa-bars {
+        visibility: visible;
+    }
+}
+
+
+
+
+
+
+
+main {
+    /* margin: 100px auto; */
+    min-height: 100vh;
+    background: linear-gradient(to bottom,
+            #40196D 0%,
+
+            #5B3981 3%,
+
+            #ffffff 8%
+            /* fades to white */
+        );
+}
+
+.hero-section {
+    text-align: center;
+    width: 62%;
+    width: 100%;
+    padding-top: 100px;
+}
+
+.hero-section h2 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+.search-bar {
+    color: white;
+    width: 62%;
+    margin: 0 auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    backdrop-filter: blur(5px);
+    /* frosted glass effect */
+    /* border: 2px solid #ffffff; */
+    background: rgba(255, 255, 255, 0.18);
+    /* background-color: transparent; */
+    z-index: 5;
+    box-shadow: 0 2px 16px rgba(64, 25, 109, 0.08);
+}
+
+.search-bar i {
+    font-size: 20px;
+    padding-right: 30px;
+    color: white;
+}
+
+.search-bar input {
+    width: 100%;
+    color: white;
+    /* or any visible color */
+    background: transparent;
+    outline: none;
+    border: none;
+    padding: 10px;
+    font-size: 1.3em;
+}
+
+
+
+
+
+/* CARDS SECTION */
+
+.card img {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.card {
+    display: flex;
+    width: 64%;
+    margin: 40px auto 0 auto;
+    border: 1px solid #80808036;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 2em;
+    background-color: white;
+    align-items: center;
+    /* box-shadow: 1px 1px  1px 1px rgba(64,25,109,0.08); */
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card:hover {
+    border: 1px solid #40196D;
+    cursor: pointer;
+}
+
+.card-meta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.card-meta img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.card h2 {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    margin-bottom: 0.5rem;
+}
+
+.card-meta {
+    font-size: 0.8rem;
+    color: #ddd;
+}
+
+
+
+
+
+
+/* FOOTER */
+
+footer {
+    padding: 50px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer-icons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+footer i {
+    color: #000000;
+}
+/* Heading */
+footer h5{
+ font-size:21px;
+ line-height:50.7px;
+}
+
+/* Paragraph */
+footer p{
+ padding-bottom:0px;
+ padding-left:0px;
+ margin-bottom:25px;
+}
